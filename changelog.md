@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.11
+
+Updated for patch 12.1.7.
+
 ## 2.4.10
 
 Updated for patch 12.1.5.
